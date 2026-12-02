@@ -1,27 +1,27 @@
 class Big < Formula
   desc "Manage your big (itsjustbig.com) Instagram DM inbox and automations"
   homepage "https://itsjustbig.com"
-  version "3.1.0"
+  version "4.0.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/D-C-Collectibles/homebrew-big/releases/download/cli-v3.1.0/big-darwin-arm64.tar.gz"
-      sha256 "4e8a36a70e599774a0424a346ba7890c94b9f0745a6d605113a53c8bc2b49efe"
+      url "https://github.com/D-C-Collectibles/homebrew-big/releases/download/cli-v4.0.0/big-darwin-arm64.tar.gz"
+      sha256 "9c141df7659a3050a43c5fdb1e64df7aa11813f81a6e20f6861ea9090e28e7e4"
     end
     on_intel do
-      url "https://github.com/D-C-Collectibles/homebrew-big/releases/download/cli-v3.1.0/big-darwin-x64.tar.gz"
-      sha256 "0c342f9ab0b23f315bbb4f20c4a6a947ba53b3ce41542c95b798bb663d4eca77"
+      url "https://github.com/D-C-Collectibles/homebrew-big/releases/download/cli-v4.0.0/big-darwin-x64.tar.gz"
+      sha256 "42ff97ee33f70eb2975401ef8ed4e247b154466fe1e8e1cc4ddf3ec33831abae"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/D-C-Collectibles/homebrew-big/releases/download/cli-v3.1.0/big-linux-arm64.tar.gz"
-      sha256 "18c1bb9c4d36c2a433ed10a1e898d9ce734a3ced64ea9afff1d43a39ac6190ca"
+      url "https://github.com/D-C-Collectibles/homebrew-big/releases/download/cli-v4.0.0/big-linux-arm64.tar.gz"
+      sha256 "fe22fdcf7ce94d716936a9736770d2cdcfeb63a7e8f94bd46d6be6247991173c"
     end
     on_intel do
-      url "https://github.com/D-C-Collectibles/homebrew-big/releases/download/cli-v3.1.0/big-linux-x64.tar.gz"
-      sha256 "c1cb1f182a7470f1cab928f49aa6984be934e3d5f8dcf65dad35c87a37b51809"
+      url "https://github.com/D-C-Collectibles/homebrew-big/releases/download/cli-v4.0.0/big-linux-x64.tar.gz"
+      sha256 "f9a067833ebaeafe6fd8e95e66a5ad51b8dff757a96088e8437334dcda6d684f"
     end
   end
 
